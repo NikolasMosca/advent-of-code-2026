@@ -1,0 +1,5 @@
+target/
+# Personal puzzle inputs must not be published (the AoC author asks for this).
+# Only the examples taken from the puzzle text are committed.
+**/input/*
+!**/input/example*.txt
