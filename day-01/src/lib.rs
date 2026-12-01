@@ -18,18 +18,38 @@ fn count_ids(input: &str) -> Vec<(u64, usize)> {
     counts.into_iter().collect()
 }
 
-pub fn identify_3_most_common_id(input: &str) -> [u64; 3] {
-    let mut by_count = count_ids(input);
-    by_count.sort_by(|a, b| b.1.cmp(&a.1));
+fn take_best(counts: &mut Vec<(u64, usize)>, is_better: impl Fn(usize, usize) -> bool) -> u64 {
+    assert!(!counts.is_empty(), "fewer than 3 distinct IDs");
 
-    [by_count[0].0, by_count[1].0, by_count[2].0]
+    let mut best = 0;
+    for i in 1..counts.len() {
+        if is_better(counts[i].1, counts[best].1) {
+            best = i;
+        }
+    }
+    counts.swap_remove(best).0
+}
+
+pub fn identify_3_most_common_id(input: &str) -> [u64; 3] {
+    let mut counts = count_ids(input);
+    let more_common = |a: usize, b: usize| a > b;
+
+    [
+        take_best(&mut counts, more_common),
+        take_best(&mut counts, more_common),
+        take_best(&mut counts, more_common),
+    ]
 }
 
 pub fn identify_3_least_common_id(input: &str) -> [u64; 3] {
-    let mut by_count = count_ids(input);
-    by_count.sort_by(|a, b| a.1.cmp(&b.1));
+    let mut counts = count_ids(input);
+    let less_common = |a: usize, b: usize| a < b;
 
-    [by_count[0].0, by_count[1].0, by_count[2].0]
+    [
+        take_best(&mut counts, less_common),
+        take_best(&mut counts, less_common),
+        take_best(&mut counts, less_common),
+    ]
 }
 
 pub fn part1(input: &str) -> impl Display {
