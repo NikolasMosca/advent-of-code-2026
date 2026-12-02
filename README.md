@@ -57,9 +57,10 @@ scripts/new-day.sh 2
 
 ## Progress
 
-| Day | Title        | Part 1 | Part 2 |
-| --- | ------------ | :----: | :----: |
-| 01  | Dusty Shed   |   ⭐   |   ⭐   |
+| Day | Title                | Part 1 | Part 2 |
+| --- | -------------------- | :----: | :----: |
+| 01  | Dusty Shed           |   ⭐   |   ⭐   |
+| 02  | Fulminating Farmland |   ⭐   |   ⭐   |
 
 ## A note on puzzle inputs
 
