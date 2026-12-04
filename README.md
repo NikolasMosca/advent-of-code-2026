@@ -62,6 +62,7 @@ scripts/new-day.sh 2
 | 01  | Dusty Shed           |   ⭐   |   ⭐   |
 | 02  | Fulminating Farmland |   ⭐   |   ⭐   |
 | 03  | Foggy Forest         |   ⭐   |   ⭐   |
+| 04  | Perilous Pier        |   ⭐   |   ⭐   |
 
 ## A note on puzzle inputs
 
