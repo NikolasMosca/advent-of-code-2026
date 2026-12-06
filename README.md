@@ -64,6 +64,7 @@ scripts/new-day.sh 2
 | 03  | Foggy Forest         |   ⭐   |   ⭐   |
 | 04  | Perilous Pier        |   ⭐   |   ⭐   |
 | 05  | Rhythmic Factory     |   ⭐   |   ⭐   |
+| 06  | Obscured Airfield    |   ⭐   |   ⭐   |
 
 ## A note on puzzle inputs
 
