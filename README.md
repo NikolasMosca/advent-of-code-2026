@@ -63,6 +63,7 @@ scripts/new-day.sh 2
 | 02  | Fulminating Farmland |   ⭐   |   ⭐   |
 | 03  | Foggy Forest         |   ⭐   |   ⭐   |
 | 04  | Perilous Pier        |   ⭐   |   ⭐   |
+| 05  | Rhythmic Factory     |   ⭐   |   ⭐   |
 
 ## A note on puzzle inputs
 
