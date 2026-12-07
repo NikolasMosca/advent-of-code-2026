@@ -65,6 +65,7 @@ scripts/new-day.sh 2
 | 04  | Perilous Pier        |   ⭐   |   ⭐   |
 | 05  | Rhythmic Factory     |   ⭐   |   ⭐   |
 | 06  | Obscured Airfield    |   ⭐   |   ⭐   |
+| 07  | Lava Flows           |   ⭐   |        |
 
 ## A note on puzzle inputs
 

@@ -3,3 +3,9 @@ target/
 # Only the examples taken from the puzzle text are committed.
 **/input/*
 !**/input/example*.txt
+
+# Private working notes for a possible recap video.
+/HISTORY.md
+
+# Discarded attempts kept for the video notes.
+/.attempts/
