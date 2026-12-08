@@ -66,6 +66,7 @@ scripts/new-day.sh 2
 | 05  | Rhythmic Factory     |   ⭐   |   ⭐   |
 | 06  | Obscured Airfield    |   ⭐   |   ⭐   |
 | 07  | Lava Flows           |   ⭐   |        |
+| 08  | Word Pass            |   ⭐   |        |
 
 ## A note on puzzle inputs
 
